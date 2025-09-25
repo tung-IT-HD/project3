@@ -661,12 +661,12 @@ a {
 }
 
 .patients .body {
-  margin-top: 150px;
+  margin-top: 160px;
+  padding: 100px 0;
 }
 
 .patients .body .heading-lv2 {
   display: flex;
-  margin-top: 270px;
   flex-direction: column;
   justify-content: center;
   align-items: center;
@@ -697,4 +697,173 @@ a {
   margin-top: 38px;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* ======================== footer ================================ */
+
+.footer {
+  background: #10375c;
+}
+
+.footer .body {
+  margin-top: 170px;
+  padding: 100px 0 42px;
+}
+
+.footer .footer-top {
+  display: flex;
+  gap: 78px;
+}
+
+.footer .body .logo {
+  display: block;
+  width: 86px;
+  height: 31px;
+}
+
+.footer .block1 {
+  max-width: 336px;
+}
+
+.footer .block1 .desc {
+  margin-top: 21px;
+  color: #a9b3bb;
+  font-family: "Open Sans";
+  font-size: 1.6rem;
+  line-height: 1.75;
+}
+
+.footer .block2 {
+  min-width: 134px;
+}
+
+.footer .Support {
+  color: #fff;
+  font-family: "Open Sans";
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.75;
+}
+
+.footer .block2 li:nth-child(2) {
+  margin-top: 20px;
+}
+
+.footer .block2 li a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #a9b3bb;
+  font-family: "Open Sans";
+  font-size: 1.4rem;
+  line-height: 1.86;
+}
+
+.footer .block2 ul:nth-child(2) {
+  margin-top: 28px;
+}
+
+.footer .block3 {
+  min-width: 134px;
+}
+
+.footer .block3 a {
+  display: inline-block;
+  color: #a9b3bb;
+  font-family: "Open Sans";
+  font-size: 1.4rem;
+  line-height: 1.86;
+  margin-top: 10px;
+}
+
+.footer .block3 li:nth-child(2) {
+  margin-top: 20px;
+}
+
+.footer .block3 ul:nth-child(2) {
+  margin-top: 28px;
+}
+
+.footer .block4 .social {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.footer .block4 .social .btn-footer {
+  display: flex;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #fff;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer .block4 .social .btn-footer:nth-child(1) {
+  background: #2e80ce;
+}
+
+.footer .block4 .Subscribe {
+  margin-top: 28px;
+}
+
+.footer .block4 .Subscribe .desc {
+  margin-top: 20px;
+  max-width: 273px;
+  color: #a9b3bb;
+  font-family: "Open Sans";
+  font-size: 1.4rem;
+  line-height: 1.86;
+}
+
+.footer .block4 .enter-email {
+  display: flex;
+  margin-top: 10px;
+}
+
+.footer .block4 .enter-email .email {
+  display: flex;
+  width: 212px;
+  flex-wrap: nowrap;
+  padding: 10px 10px 0;
+  color: #9ca8b1;
+  font-family: "Open Sans";
+  font-size: 14px;
+  line-height: 1.86;
+  border-radius: 4px;
+  border: 1px solid #406181;
+}
+
+.footer .block4 .btn-subscribe {
+  color: #fff;
+  font-family: "Open Sans";
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.86;
+  width: 108px;
+  height: 46px;
+  border-radius: 4px;
+  background: #2e80ce;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 12px;
+}
+
+.footer .footer-bottom::before {
+  display: inline-block;
+  content: "";
+  width: 1170px;
+  height: 1px;
+  background: #406181;
+  margin-top: 28px;
+}
+
+.footer .copy-right {
+  text-align: center;
+  color: #aab3ba;
+  font-family: "Open Sans";
+  font-size: 1.4rem;
+  line-height: 1.86;
+  margin-top: 28px;
 }
